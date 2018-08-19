@@ -27,4 +27,4 @@ Prior to this point, QR Codes have been used for:
 Dades seeks to use the QR code technology to identify, authenticate, and validate Entities in Agencies, by other Agencies. Entities refer to people and objects; while Agencies refer to institutions, organizations, governments, companies, schools.
 
 Below is a diagrammatic illustration of Dades:
-![Dades](https://c8bd2cc33db927a3ea0813d78c25b5f4.s3.amazonaws.com/tlssavings/app/images/utility_bills/Sz8E984XtWharujLWZDPKlIN1YseS9UU09f5Xb5P.png)
+<p align="center"><img src="https://c8bd2cc33db927a3ea0813d78c25b5f4.s3.amazonaws.com/tlssavings/app/images/utility_bills/Sz8E984XtWharujLWZDPKlIN1YseS9UU09f5Xb5P.png" width="400"></p>
